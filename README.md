@@ -1,4 +1,4 @@
-# IT Student | Aspiring Developer
+# BCA Student | Anjali Sharma
 🌱 Learning & exploring new technologies
 💻 Turning ideas into code
 🚀 Building projects and improving my skills
